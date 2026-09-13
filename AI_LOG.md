@@ -1,4 +1,7 @@
 AI Usage Log
+
+Anthropic (2026) Claude response to prompt requesting Harvard-style references for four web sources, 13 September. Available at: https://claude.ai/
+
 Entry: Privacy Policy Content
 
 Date: 2026-09-07 Tool used: Claude (Anthropic), Claude Sonnet 5, via claude.ai Category of use (per brief's AI Policy): "Generating placeholder text or content for optional pages like 'Terms and Conditions'" — an allowed use.
