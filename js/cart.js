@@ -46,8 +46,16 @@ const clearCartBtn = document.querySelector(".clear-cart");
 
 clearCartBtn.addEventListener("click", () => {
   cartBadge.textContent = 0;
-  localStorage.clear();
+  localStorage.removeItem("cart");
   cart = [];
+  checkoutSection.innerHTML = "";
+  checkoutSection.textContent = "Your cart is empty";
+  checkoutSection.classList.add("empty-cart");
+
+  if (totalSection) {
+    displayCost();
+  }
+
   showToast("Your cart was cleared!", "success");
 });
 

@@ -22,7 +22,10 @@ This project is a JavaScript version based on the pure HTML/CSS project Rainy Da
 
 ### Improvements made for Portfolio 1
 
-@@@Siri-AnnNoroff
+- Added aria-label to cart icon
+- Checkout uses discounted prices where applicable
+- Clear cart button clears only cart
+- Clear cart button shows "Your cart is empty"
 
 ## Built with
 

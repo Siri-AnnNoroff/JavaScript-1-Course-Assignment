@@ -79,7 +79,7 @@ function calculateCost() {
     if (product.onSale === true) {
       itempPrice = product.discountedPrice;
     }
-    totalCost += product.price * product.quantity;
+    totalCost += itempPrice * product.quantity;
   });
   return totalCost;
 }
