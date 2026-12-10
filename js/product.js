@@ -76,6 +76,8 @@ function displaySingleJacket(jacket) {
     productDetails.appendChild(originalPrice);
   }
 
+  document.title = jacket.title + " | Rainy Days";
+
   jacket.sizes.forEach((size) => {
     const sizeBtn = document.createElement("button");
     sizeBtn.classList.add("size-button");
